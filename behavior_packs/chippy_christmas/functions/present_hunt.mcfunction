@@ -1,7 +1,7 @@
 tellraw @a {"rawtext":[{"text":"§l§6Present Hunt started! Collect together!"}]}
-execute as @a at @s run summon item ~ ~1 ~ {Item:{id:"minecraft:cookie",Count:1b}}
-execute as @a at @s run summon item ~3 ~1 ~ {Item:{id:"minecraft:golden_apple",Count:1b}}
-execute as @a at @s run summon item ~-3 ~1 ~ {Item:{id:"minecraft:emerald",Count:1b}}
+execute as @a at @s run summon item ~ ~1 ~ cookie
+execute as @a at @s run summon item ~3 ~1 ~ golden_apple
+execute as @a at @s run summon item ~-3 ~1 ~ emerald
 scoreboard players add @a presents 3
 scoreboard players add @a collection 10
 scoreboard players add @a challenges 1
