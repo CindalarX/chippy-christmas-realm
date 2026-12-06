@@ -1,11 +1,11 @@
-# Initialize Chippy Christmas
 scoreboard objectives add presents dummy "§aPresents"
-scoreboard objectives add chippy_wins dummy "§cChippy Wins"
 scoreboard objectives add collection dummy "§eCollection"
+scoreboard objectives add pets dummy "§dPets"
+scoreboard objectives add challenges dummy "§6Challenges"
 
-scoreboard objectives setdisplay sidebar presents
+scoreboard objectives setdisplay sidebar collection
 
-tellraw @a {"rawtext":[{"text":"§l§a§nWelcome to Chippy Christmas!"}]}
-tellraw @a {"rawtext":[{"text":"§eChippy is friendly during the day and scary at night."}]}
-tellraw @a {"rawtext":[{"text":"§bType /function help for commands."}]}
-tellraw @a {"rawtext":[{"text":"§6Run /function summon_chippy to bring Chippy into the world."}]}
+tellraw @a {"rawtext":[{"text":"§l§a§nChippy Christmas is ready!"}]}
+tellraw @a {"rawtext":[{"text":"§eWork together, collect presents, unlock pets and rewards."}]}
+tellraw @a {"rawtext":[{"text":"§bType /function help for all commands."}]}
+tellraw @a {"rawtext":[{"text":"§6Start with /function summon_chippy"}]}
