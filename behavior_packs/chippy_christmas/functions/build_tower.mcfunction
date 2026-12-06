@@ -1,33 +1,25 @@
-# Interesting Christmas tower
+# Reliable Christmas tower
 tellraw @a {"rawtext":[{"text":"§l§6Building Christmas Tower..."}]}
 
-# Clear space and base
-execute as @s at @s run fill ^ ^-2 ^6 ^ ^-2 ^20 iron_block
-execute as @s at @s run fill ^ ^-1 ^6 ^ ^-1 ^20 snow
+# Build 10 blocks ahead
+fill ~-4 ~-1 ~10 ~4 ~-1 ~20 iron_block
+fill ~-3 ~0 ~11 ~3 ~0 ~19 snow
 
-# Main tower with layers
-execute as @s at @s run fill ^ ^ ^8 ^ ^35 ^8 quartz_block
-execute as @s at @s run fill ^ ^1 ^8 ^ ^34 ^8 air
+# Tower
+fill ~-1 ~0 ~15 ~1 ~30 ~15 quartz_block
+fill ~ ~1 ~15 ~ ~29 ~15 air
 
-# Mid platforms
-execute as @s at @s run fill ^-3 ^12 ^5 ^3 ^12 ^11 quartz_stairs
-execute as @s at @s run fill ^-3 ^24 ^5 ^3 ^24 ^11 quartz_stairs
+# Platforms
+fill ~-3 ~10 ~12 ~3 ~10 ~18 quartz_block
+fill ~-3 ~20 ~12 ~3 ~20 ~18 quartz_block
 
 # Top
-execute as @s at @s run setblock ^ ^36 ^8 glowstone
-execute as @s at @s run setblock ^ ^37 ^8 lantern
-execute as @s at @s run setblock ^ ^38 ^8 sea_lantern
+setblock ~ ~31 ~15 glowstone
+setblock ~ ~32 ~15 lantern
 
-# Museum room
-execute as @s at @s run fill ^-4 ^0 ^4 ^4 ^5 ^12 glass
-execute as @s at @s run fill ^-3 ^1 ^5 ^3 ~4 ^11 air
-execute as @s at @s run setblock ^ ^1 ^6 iron_door
+# Museum
+fill ~-3 ~1 ~12 ~3 ~4 ~14 glass
+fill ~-2 ~2 ~13 ~2 ~3 ~13 air
 
-# Displays
-execute as @s at @s run setblock ^2 ^2 ^7 item_frame
-execute as @s at @s run setblock ^-2 ^2 ^7 item_frame
-execute as @s at @s run summon item ^3 ^2 ^7 diamond
-execute as @s at @s run summon item ^-3 ^2 ^7 emerald
-
-tellraw @a {"rawtext":[{"text":"§aChristmas Tower built with museum!"}]}
-scoreboard players add @a collection 15
+tellraw @a {"rawtext":[{"text":"§aTower built! Walk forward to find it."}]}
+scoreboard players add @a collection 10
