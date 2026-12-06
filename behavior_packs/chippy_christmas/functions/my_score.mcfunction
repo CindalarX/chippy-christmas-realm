@@ -1,0 +1,2 @@
+tellraw @s {"rawtext":[{"text":"§eYour Presents: "},{"score":{"name":"@s","objective":"presents"}}]}
+tellraw @s {"rawtext":[{"text":"§eYour Collection: "},{"score":{"name":"@s","objective":"collection"}}]}

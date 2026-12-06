@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Chippy Christmas",
+    "description": "Giant elf Chippy - friendly by day, scary by night. Co-op Christmas challenges with in-game rewards.",
+    "uuid": "c1d2e3f4-a5b6-7890-cdef-123456789abc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d2e3f4a5-b6c7-8901-def0-23456789abcd",
+      "version": [1, 0, 0]
+    }
+  ]
+}
