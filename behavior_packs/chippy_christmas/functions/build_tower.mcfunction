@@ -5,7 +5,7 @@ tellraw @a {"rawtext":[{"text":"§l§6Building the Christmas Tower!"}]}
 fill ~-8 ~-1 ~-8 ~8 ~-1 ~8 iron_block
 fill ~-7 ~0 ~-7 ~7 ~0 ~7 snow
 
-# Tower structure (simple tall tower)
+# Tower structure
 fill ~-2 ~0 ~-2 ~2 ~25 ~2 quartz_block
 fill ~-1 ~1 ~-1 ~1 ~24 ~1 air
 
@@ -28,10 +28,10 @@ setblock ~-2 ~2 ~2 item_frame
 setblock ~2 ~2 ~-2 item_frame
 setblock ~-2 ~2 ~-2 item_frame
 
-# Some display items nearby
-summon item ~3 ~2 ~ {Item:{id:"minecraft:diamond",Count:1b}}
-summon item ~-3 ~2 ~ {Item:{id:"minecraft:emerald",Count:1b}}
-summon item ~ ~2 ~3 {Item:{id:"minecraft:golden_apple",Count:1b}}
+# Display items
+summon item ~3 ~2 ~ diamond
+summon item ~-3 ~2 ~ emerald
+summon item ~ ~2 ~3 golden_apple
 
 tellraw @a {"rawtext":[{"text":"§aTower and museum built! Climb up and look around."}]}
 scoreboard players add @a collection 15
