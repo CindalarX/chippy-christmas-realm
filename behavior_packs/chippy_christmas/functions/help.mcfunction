@@ -1,5 +1,6 @@
 tellraw @a {"rawtext":[{"text":"§l§aEasy Commands"}]}
 tellraw @a {"rawtext":[{"text":"§e/function start - Begin everything"}]}
+tellraw @a {"rawtext":[{"text":"§e/function build_tower - Build giant tower + museum"}]}
 tellraw @a {"rawtext":[{"text":"§e/function present_hunt"}]}
 tellraw @a {"rawtext":[{"text":"§e/function tree_race"}]}
 tellraw @a {"rawtext":[{"text":"§e/function night_survive"}]}
